@@ -18,23 +18,23 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/code-input": "^7.3.16",
+    "@sanity/code-input": "^7.3.18",
     "@sanity/icons": "^5.4.0",
-    "@sanity/table": "^3.1.21",
-    "@sanity/vision": "^6.25.0",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
-    "sanity": "^6.25.0",
-    "sanity-plugin-mux-input": "^5.3.1",
+    "@sanity/table": "^3.1.22",
+    "@sanity/vision": "^6.27.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.27.0",
+    "sanity-plugin-mux-input": "^5.4.3",
     "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@sanity/eslint-config-studio": "^7",
-    "@types/react": "^19.2.14",
-    "eslint": "^10.8.1",
-    "prettier": "^3.5",
+    "@sanity/eslint-config-studio": "^7.0.0",
+    "@types/react": "^19.3.3",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
     "vitest": "^5.1.2",
-    "typescript": "~6.0"
+    "typescript": "~6.0.3"
   },
   "prettier": {
     "bracketSpacing": false,
