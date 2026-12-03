@@ -8,8 +8,9 @@ The Next.js app lives in `frontend/`. These guides cover its routes, UI, metadat
 - [Posts](posts.md) (`app/posts/`, `app/feed.xml/`, `features/posts/`): the index, article pages, and RSS feed.
 - [Links and buttons](links-and-buttons.md) (`components/`, `features/sanity/link/`): the `Link` and `Button` components.
 - [Color scheme](color-scheme.md) (`features/style/colors.css`): system light and dark mode.
-- [SEO and structured data](seo-and-structured-data.md) (`features/*/metadata.ts`, `components/json-ld.tsx`, `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts`): metadata, JSON-LD, sitemap, and manifest.
+- [SEO and structured data](seo-and-structured-data.md) (`features/*/metadata.ts`, `components/json-ld.tsx`, `app/sitemap.ts`, `app/robots.txt/`, `app/manifest.ts`): metadata, JSON-LD, sitemap, and manifest.
 - [llms.txt and Markdown](llms-txt.md) (`app/llms.txt/`, `app/llms-full.txt/`, `app/posts/[slug]/md/`, `features/sections/markdown.ts`): plain-text and Markdown versions of the site.
+- [Agent discovery](agent-discovery.md) (`next.config.ts`, `app/md/`, `app/.well-known/`, `app/robots.txt/`, `features/site/agent-discovery.ts`): Markdown for agents, the `Link` header, Content Signals, the agent skill, and the ARD catalog.
 - [WebMCP](webmcp.md) (`features/site/webmcp.tsx`): tools for AI agents in the browser.
 - [Browser automation](browser-automation.md): verifying the site in a browser.
 

@@ -124,6 +124,24 @@ test("public discovery endpoints return canonical content", async ({
   expect(await robots.text()).toContain("Disallow: /api/");
 });
 
+test("pages return Markdown only when an agent asks for it", async ({
+  request,
+}) => {
+  const markdown = { Accept: "text/markdown" };
+
+  for (const path of ["/", "/contact"]) {
+    const response = await request.get(path, { headers: markdown });
+    expect(response.headers()["content-type"]).toContain("text/markdown");
+    expect(await response.text()).toMatch(/^# /);
+  }
+
+  const html = await request.get("/contact");
+  expect(html.headers()["content-type"]).toContain("text/html");
+
+  const robots = await request.get("/robots.txt", { headers: markdown });
+  expect(robots.headers()["content-type"]).toContain("text/plain");
+});
+
 for (const colorScheme of ["light", "dark"] as const) {
   test(`every sitemap page is accessible in ${colorScheme} mode`, async ({
     page,

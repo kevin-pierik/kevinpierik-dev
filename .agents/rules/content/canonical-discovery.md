@@ -4,7 +4,7 @@ rubric: seo
 severity: blocking
 paths:
   - "frontend/src/app/sitemap.ts"
-  - "frontend/src/app/robots.ts"
+  - "frontend/src/app/robots.txt/**"
   - "frontend/src/app/llms.txt/**"
   - "frontend/src/app/feed.xml/**"
   - "frontend/src/app/**/*not-found.tsx"
@@ -18,7 +18,7 @@ paths:
 
 - A sitemap, `llms.txt`, or feed entry whose URL differs from the page's canonical, such as a trailing slash, `http`, or a missing `www`.
 - Drafts, unpublished documents, or the 404 page in any of these files.
-- A change to `robots.ts` that removes the `/api/` disallow or the sitemap link.
+- A change to `robots.txt/route.ts` that removes the `/api/` disallow, the sitemap link, or the Content Signals.
 - `robots: { index: true }`, or a removed `noindex`, in `not-found.tsx`.
 - A new public route that is missing from the sitemap and `llms.txt`.
 

@@ -46,8 +46,9 @@ The site URL, name, and the `#person` and `#website` ids live in `frontend/src/f
 
 ## Other files
 
-- `frontend/src/app/sitemap.ts` lists the public pages, including the posts index and the contact page, and every published article. Sanity pages and articles have a `lastModified`; the contact page has none, because it has no edit date. The posts index takes the later of its own page document and its newest article, so a new post updates it too. Its URLs match the canonicals exactly, with no trailing slash.
-- `frontend/src/app/robots.ts` allows everything except `/api/` and points to the sitemap.
+- `frontend/src/app/sitemap.ts` lists the public pages, including the posts index, and every published article. Sanity pages and articles have a `lastModified`. The posts index takes the later of its own page document and its newest article, so a new post updates it too. Its URLs match the canonicals exactly, with no trailing slash.
+- `frontend/src/app/robots.txt/route.ts` allows everything except `/api/`, points to the sitemap, and declares Content Signals ([Agent discovery](agent-discovery.md)).
+- `frontend/next.config.ts` permanently redirects `/nl` and everything below it to the same path without `/nl`. The site had a Dutch version there; Google still requested `/nl` and reported it as a 404 in Search Console.
 - `frontend/src/app/manifest.ts` serves `/manifest.webmanifest` with the name and icons.
 
 ## Off-site signals

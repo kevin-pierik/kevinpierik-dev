@@ -13,8 +13,9 @@ export function uriFromTitle(title: string) {
 }
 
 const reservedUris = [
-  /^\/contact$/,
   /^\/privacy$/,
+  /^\/md(\/|$)/,
+  /^\/nl(\/|$)/,
   /^\/posts\/./,
   /^\/api(\/|$)/,
   /^\/studio(\/|$)/,
