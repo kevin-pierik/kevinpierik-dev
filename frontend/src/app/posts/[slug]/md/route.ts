@@ -18,6 +18,7 @@ export async function GET(
   return new Response(articleMarkdown(article), {
     headers: {
       "content-type": "text/markdown; charset=utf-8",
+      vary: "Accept",
       "x-robots-tag": "noindex",
     },
   });

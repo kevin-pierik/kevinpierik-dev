@@ -33,8 +33,10 @@ describe('uriProblem', () => {
   })
 
   test('rejects paths the site already uses', () => {
-    expect(uriProblem('/contact')).toBeDefined()
     expect(uriProblem('/privacy')).toBeDefined()
+    expect(uriProblem('/md/about')).toBeDefined()
+    expect(uriProblem('/nl')).toBeDefined()
+    expect(uriProblem('/mdx')).toBeUndefined()
     expect(uriProblem('/posts/hello')).toBeDefined()
     expect(uriProblem('/api')).toBeDefined()
   })

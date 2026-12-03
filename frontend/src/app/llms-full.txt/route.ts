@@ -1,8 +1,8 @@
 import { getPage, getPageUris } from "@/features/pages/fetch";
+import { pageToMarkdown } from "@/features/pages/markdown";
 import { getArticle, getArticles } from "@/features/posts/fetch";
 import { articleMarkdown } from "@/features/posts/markdown";
-import { sectionsToMarkdown } from "@/features/sections/markdown";
-import { absoluteUrl, llmsHeader } from "@/features/site";
+import { llmsHeader } from "@/features/site";
 
 export const dynamic = "force-static";
 
@@ -16,15 +16,7 @@ export async function GET(): Promise<Response> {
 
   const body = [
     llmsHeader,
-    ...pages.map((page) =>
-      [
-        `# ${page.title}`,
-        `URL: ${absoluteUrl(page.uri)}`,
-        sectionsToMarkdown(page.sections),
-      ]
-        .filter(Boolean)
-        .join("\n\n"),
-    ),
+    ...pages.map(pageToMarkdown),
     ...articles.map(articleMarkdown),
   ].join("\n\n---\n\n");
 

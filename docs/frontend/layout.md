@@ -4,7 +4,7 @@ The site aims for an editorial, almost unstyled look, modelled on nunocoelho.me:
 
 ## Container
 
-`frontend/src/app/layout.tsx` is the only root layout: `<html>`, the site metadata and viewport, the global stylesheet, the font, the skip link, and Lenis. Pages render the header, `<main class="site-container">`, and footer as siblings. The public site uses English copy.
+`frontend/src/app/layout.tsx` is the only root layout: `<html>`, the site metadata and viewport, the global stylesheet, the font, the skip link, and Lenis. Pages render the header, `<main class="site-container">`, and footer as siblings. The public site uses English copy. `experimental.inlineCss` in `frontend/next.config.ts` puts the compiled CSS (about 8 KB gzipped) in a `<style>` tag instead of a render-blocking `<link>`, so a first visit needs one request fewer before it can paint; returning visitors download it again with every page.
 
 The container is the `site-container` utility in `frontend/src/features/style/tailwind.css`: full width, with side padding of 3.5% (at least 1.5rem), growing on wide screens so the content stays centred at 70rem (1120px). The padding does the centring instead of a `max-width`, so the header blur and the carousel can still reach the screen edges. The header, `<main>`, and footer all use it, so their edges line up.
 
