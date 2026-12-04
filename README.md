@@ -9,7 +9,7 @@ The source for [kevinpierik.dev](https://www.kevinpierik.dev): a professional pr
 - Bun workspaces for the frontend and Studio
 - React Server Components, Tailwind CSS 4, and Geist
 - Sanity for pages and articles
-- ESLint, Prettier, and Vitest
+- Biome and Vitest
 - Vercel for the website and Sanity hosting for the Studio
 
 ## Project structure
@@ -55,6 +55,8 @@ bun run qa
 ```
 
 The tests live beside the code they cover. `bun run qa` checks formatting, lint, types, tests, and the frontend production build.
+
+[Biome](https://biomejs.dev) formats and lints everything, from the one `biome.json` in the root. `bun run format` also sorts Tailwind classes, using `frontend/src/features/style/tailwind.css` for the custom utilities and variants. Biome's Markdown formatter does not understand front matter, so `.agents/rules/`, `.agents/experts/`, and `.agents/README.md` are left out and written by hand. When a lint rule is wrong for a line, suppress it with `// biome-ignore rule: reason`; rules that are wrong for a whole file are switched off for that file in `biome.json`.
 
 ## License
 

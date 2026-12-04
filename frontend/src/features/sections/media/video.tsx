@@ -55,7 +55,7 @@ export function Video({
   }, [loops]);
 
   return (
-    // eslint-disable-next-line jsx-a11y/media-has-caption -- captions are the Mux text tracks rendered below
+    // biome-ignore lint/a11y/useMediaCaption: captions are the Mux text tracks rendered below
     <video
       aria-label={title}
       className={className}

@@ -31,7 +31,7 @@ A GitHub ruleset named "Protect main" blocks direct pushes, force pushes, and de
 
 ## Dependency updates
 
-[Renovate](https://docs.renovatebot.com) (`renovate.json`) opens dependency pull requests weekly. Minor and patch updates share one pull request, `deps: Update minor and patch dependencies`; each major update gets its own, such as `deps: Update eslint to v10`. Semantic commits are disabled so titles keep the `area: Description` style and become the squash commit unchanged. TypeScript is held below 7 until `typescript-eslint` supports it. Renovate runs through the Mend Renovate GitHub App.
+[Renovate](https://docs.renovatebot.com) (`renovate.json`) opens dependency pull requests weekly. Minor and patch updates share one pull request, `deps: Update minor and patch dependencies`; each major update gets its own, such as `deps: Update vitest to v6`. Semantic commits are disabled so titles keep the `area: Description` style and become the squash commit unchanged. TypeScript is held below 7 until `typescript-eslint` supports it. Renovate runs through the Mend Renovate GitHub App.
 
 ## Environment
 

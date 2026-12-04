@@ -1,6 +1,6 @@
 import { Link } from "@/components/link";
 
-import { getArticles, postsPath } from "./fetch";
+import { type getArticles, postsPath } from "./fetch";
 import { formatDate } from "./format-date";
 import { HoverArrow } from "@/components/hover-arrow";
 

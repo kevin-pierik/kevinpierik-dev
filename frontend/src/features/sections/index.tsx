@@ -58,6 +58,7 @@ function SectionContent({ section }: { section: Section }) {
           <thead>
             <tr>
               {head.cells?.map((cell, index) => (
+                // biome-ignore lint/suspicious/noArrayIndexKey: cells are plain strings without an id
                 <th key={index} scope="col">
                   {cell}
                 </th>
@@ -68,6 +69,7 @@ function SectionContent({ section }: { section: Section }) {
             {rows.map((row) => (
               <tr key={row._key}>
                 {row.cells?.map((cell, index) => (
+                  // biome-ignore lint/suspicious/noArrayIndexKey: cells are plain strings without an id
                   <td key={index}>{cell}</td>
                 ))}
               </tr>

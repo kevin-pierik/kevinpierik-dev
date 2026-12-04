@@ -9,7 +9,6 @@
     "deploy": "sanity deploy",
     "dev": "sanity dev",
     "start": "sanity start",
-    "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "typegen": "sanity schema extract --enforce-required-fields --force && sanity typegen generate"
@@ -29,17 +28,8 @@
     "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "@sanity/eslint-config-studio": "^7.0.0",
     "@types/react": "^19.3.3",
-    "eslint": "^10.16.0",
-    "prettier": "^3.10.2",
-    "vitest": "^5.1.2",
-    "typescript": "~6.0.3"
-  },
-  "prettier": {
-    "bracketSpacing": false,
-    "printWidth": 100,
-    "semi": false,
-    "singleQuote": true
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
   }
 }

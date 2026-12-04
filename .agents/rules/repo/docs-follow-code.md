@@ -23,7 +23,7 @@ paths:
 
 ## Do not flag
 
-- Directives such as `// @ts-expect-error` or `// eslint-disable-next-line` with a short reason.
+- Directives such as `// @ts-expect-error` or `// biome-ignore` with a short reason.
 - JSDoc on exported types that editors show on hover, when it describes rather than explains history.
 
 ## Why
