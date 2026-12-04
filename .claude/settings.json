@@ -15,7 +15,7 @@
       "Bash(bun run build)",
       "Bash(bun run build:studio)",
       "Bash(bun run qa)",
-      "Bash(bunx prettier *)",
+      "Bash(bunx biome *)",
       "Bash(bunx agent-browser *)",
       "Bash(git status *)",
       "Bash(git diff *)",
@@ -42,8 +42,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "jq -r '.tool_response.filePath // .tool_input.file_path' | { read -r f; bunx prettier --write --ignore-unknown \"$f\"; } >/dev/null 2>&1 || true",
-            "statusMessage": "Formatting with Prettier"
+            "command": "jq -r '.tool_response.filePath // .tool_input.file_path' | { read -r f; bunx biome format --write --no-errors-on-unmatched \"$f\"; bunx biome lint --write --only=nursery/useTailwindSortedClasses --no-errors-on-unmatched \"$f\"; } >/dev/null 2>&1 || true",
+            "statusMessage": "Formatting with Biome"
           }
         ]
       }

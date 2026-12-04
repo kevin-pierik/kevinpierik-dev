@@ -19,9 +19,9 @@
     "dev:studio": "bun --filter studio dev",
     "build": "bun --filter frontend build",
     "build:studio": "bun --filter studio build",
-    "lint": "bun --filter '*' lint",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "lint": "biome lint .",
+    "format": "biome lint --write --only=nursery/useTailwindSortedClasses . && biome format --write .",
+    "format:check": "biome format .",
     "typecheck": "bun run typegen && bun --filter '*' typecheck",
     "test": "bun --filter '*' test",
     "test:watch": "bun --filter frontend test:watch",
@@ -30,8 +30,7 @@
     "typegen": "bun --filter studio typegen"
   },
   "devDependencies": {
-    "prettier": "^3.10.2",
-    "prettier-plugin-tailwindcss": "^0.8.1"
+    "@biomejs/biome": "2.6.10"
   },
   "packageManager": "bun@1.3.14",
   "ignoreScripts": [

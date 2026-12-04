@@ -13,6 +13,7 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   return (
+    // biome-ignore lint/a11y/useAriaPropsSupportedByRole: this footer is the page's contentinfo landmark, named by its heading
     <footer
       aria-labelledby="footer-title"
       className="site-container grid gap-y-[2lh] pt-[10lh] pb-[4lh] site:grid-cols-[12.6875rem_1fr_auto] site:gap-x-6"

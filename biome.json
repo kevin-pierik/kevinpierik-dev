@@ -1,0 +1,100 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": [
+      "**",
+      "!**/.agents/skills",
+      "!.claude/skills",
+      "!.claude/rules",
+      "!.claude/agents",
+      "!.agents/rules",
+      "!.agents/experts",
+      "!.agents/README.md",
+      "!.claude/worktrees",
+      "!**/public",
+      "!bun.lock",
+      "!skills-lock.json",
+      "!studio/schema.json",
+      "!studio/dist",
+      "!studio/.sanity",
+      "!frontend/next-env.d.ts",
+      "!frontend/src/features/sanity/sanity.types.ts"
+    ]
+  },
+  "assist": {
+    "enabled": false
+  },
+  "formatter": {
+    "indentStyle": "space",
+    "indentWidth": 2
+  },
+  "css": {
+    "parser": {
+      "tailwindDirectives": true
+    }
+  },
+  "linter": {
+    "rules": {
+      "preset": "recommended",
+      "style": {
+        "noNonNullAssertion": "off"
+      },
+      "nursery": {
+        "useTailwindSortedClasses": {
+          "level": "error",
+          "fix": "safe"
+        }
+      }
+    },
+    "domains": {
+      "next": "recommended",
+      "react": "recommended"
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["studio/**"],
+      "formatter": {
+        "lineWidth": 100
+      },
+      "javascript": {
+        "formatter": {
+          "quoteStyle": "single",
+          "semicolons": "asNeeded",
+          "bracketSpacing": false
+        }
+      }
+    },
+    {
+      "includes": ["frontend/src/features/style/animations.css"],
+      "linter": {
+        "rules": {
+          "complexity": {
+            "noImportantStyles": "off"
+          }
+        }
+      }
+    },
+    {
+      "includes": [
+        "frontend/src/app/layout.tsx",
+        "frontend/src/components/json-ld.tsx"
+      ],
+      "linter": {
+        "rules": {
+          "security": {
+            "noDangerouslySetInnerHtml": "off"
+          }
+        }
+      }
+    }
+  ],
+  "tailwind": {
+    "stylesheet": "frontend/src/features/style/tailwind.css"
+  }
+}
