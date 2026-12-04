@@ -3,7 +3,6 @@
 @import "./typography.css";
 @import "./animations.css";
 @import "lenis/dist/lenis.css";
-@import "@blossom-carousel/react/style.css" layer(components);
 
 @layer base {
   * {

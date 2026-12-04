@@ -39,7 +39,7 @@ export function SiteFooter() {
             Privacy policy
           </Link>
         </p>
-        <ThemeToggle className="-ml-1.5 site:mt-auto site:-mr-1.5 site:-mb-1.5 site:ml-0" />
+        <ThemeToggle className="-ml-2 site:mt-auto site:-mr-2 site:-mb-1.5 site:ml-0 pointer-coarse:-ml-3.5 site:pointer-coarse:-mr-3.5" />
       </div>
     </footer>
   );
