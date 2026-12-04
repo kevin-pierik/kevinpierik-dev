@@ -16,7 +16,6 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@blossom-carousel/react": "^1.8.1",
     "@portabletext/markdown": "^2.9.7",
     "@sanity/client": "^7.28.0",
     "@sanity/image-url": "^2.2.0",
