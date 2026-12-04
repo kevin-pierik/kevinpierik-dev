@@ -13,7 +13,7 @@ export const linkStyles = {
   nav: `underline-offset-[3px] hover:underline ${focusText}`,
   pill: `inline-flex items-center rounded-full px-3 py-1.5 transition-colors pointer-coarse:min-h-11 hover:bg-subtle hover:text-foreground ${focus}`,
   plain: focusText,
-  primary: `inline-flex min-h-8 items-center gap-1.5 rounded-full bg-foreground px-3.5 py-1.5 font-medium text-background transition-opacity pointer-coarse:min-h-11 hover:opacity-80 ${ring} focus-visible:outline-offset-2`,
+  primary: `inline-flex min-h-8 items-center gap-1.5 rounded-full bg-foreground px-3.5 py-1.5 font-medium text-background transition-opacity pointer-coarse:min-h-11 hover:opacity-80 ${focus}`,
   outline: `inline-flex min-h-8 items-center gap-1.5 rounded-full border bg-background px-3.5 py-1.5 font-medium text-foreground transition-colors pointer-coarse:min-h-11 hover:bg-subtle ${focus}`,
   subtle: `inline-flex min-h-8 items-center gap-1 rounded-full bg-subtle px-3 text-foreground transition-colors hover:bg-subtle-hover ${focus}`,
 };

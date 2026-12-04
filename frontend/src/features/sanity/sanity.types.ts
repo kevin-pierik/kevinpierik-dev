@@ -23,14 +23,6 @@ export type Summarize = {
   tags?: Array<string>;
 };
 
-export type AnalyzeStructure = {
-  jobId?: string;
-  completedAt?: number;
-  title?: string;
-  summary?: string;
-  tags?: Array<string>;
-};
-
 export type Moderate = {
   jobId?: string;
   completedAt?: number;
@@ -430,7 +422,6 @@ export type MuxVideoAsset = {
 export type MuxRobotsOutputs = {
   _type: "mux.robotsOutputs";
   summarize?: Summarize;
-  analyzeStructure?: AnalyzeStructure;
   moderate?: Moderate;
 };
 
@@ -473,7 +464,6 @@ export type MuxRobotsPendingCreate = {
   workflow?: string;
   directiveId?: string;
   requestedAt?: number;
-  apiVersion?: string;
 };
 
 export type MuxRobotsDirectiveRun = {
@@ -672,7 +662,6 @@ export type Geopoint = {
 
 export type AllSanitySchemaTypes =
   | Summarize
-  | AnalyzeStructure
   | Moderate
   | MaxScores
   | SanityImageAssetReference

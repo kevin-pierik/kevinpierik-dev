@@ -42,7 +42,7 @@ The "Read more" and "See all posts" links use `HoverArrow` from `frontend/src/co
 
 On `:focus-visible` everything shows a soft 3px `focus` outline, in the style of the macOS focus ring. `frontend/src/components/link.tsx` exports two variants:
 
-- `focus`: the outline sits right against the element and follows its rounding. Pills, buttons, the menu buttons, the accordion rows, the copy button, tables, and the carousel use it. The `primary` link keeps the outline 2px away instead, so it shows against the page rather than its own dark fill.
+- `focus`: the outline sits right against the element and follows its rounding. Pills, buttons (including `primary`), the menu buttons, the accordion rows, the copy button, tables, and the carousel use it.
 - `focusText`: for links in running text and other inline links, the outline sits 2px away and gets small rounded corners, so it doesn't touch the letters. The `text`, `nav`, and `plain` link styles and the heading links use it.
 
 Code blocks draw the outline 3px inside the `<pre>`, so it isn't clipped by the frame. Don't add `outline-none`: in Tailwind 4 it sets `--tw-outline-style: none`, which `outline-3` reads, so the outline disappears.
